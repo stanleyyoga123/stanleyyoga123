@@ -7,7 +7,9 @@ My title has said "Machine Learning Engineer", but most of my days were
 engineering and operations. I like making systems faster, cheaper, and simpler,
 and I learn new technology best by building something with it.
 
-- Melbourne, Australia
+A bit more about me:
+
+- Based in Melbourne, Australia
 - 3 years of experience in ML, backend, and infrastructure engineering at tiket.com and as a part-time freelancer
 - Finishing a Master of Computer Science at the University of Melbourne (Dec 2026)
 - Interested in ML platforms, infrastructure, data, and backend engineering
