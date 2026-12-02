@@ -35,15 +35,15 @@ A few things I'm proud of from my time at tiket.com and my part-time freelance w
 
 ## Toolbox
 
-**Languages & backend** · Python, SQL, FastAPI, React
+**Languages & backend:** Python, SQL, FastAPI, React
 
-**ML & AI** · PyTorch, TensorFlow, XGBoost, CatBoost, vLLM, TensorRT, Triton, RAG, MCP
+**ML & AI:** PyTorch, TensorFlow, XGBoost, CatBoost, vLLM, TensorRT, Triton, RAG, MCP
 
-**Infra & MLOps** · Kubernetes, Docker, Terraform, Ansible, KEDA, Kubeflow, Jenkins, GitHub Actions
+**Infra & MLOps:** Kubernetes, Docker, Terraform, Ansible, KEDA, Kubeflow, Jenkins, GitHub Actions
 
-**Data** · Elasticsearch, Redis, PostgreSQL, MongoDB, BigQuery, Milvus, Databricks
+**Data:** Elasticsearch, Redis, PostgreSQL, MongoDB, BigQuery, Milvus, Databricks
 
-**Cloud & observability** · AWS, GCP, Pub/Sub, Prometheus, Jaeger, Loki
+**Cloud & observability:** AWS, GCP, Pub/Sub, Prometheus, Jaeger, Loki
 
 ## Socials
 
